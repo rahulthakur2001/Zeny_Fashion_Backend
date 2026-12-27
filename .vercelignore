@@ -1,0 +1,2 @@
+# The settings of this computer never go to Vercel, not even with the "vercel" command.
+.env
