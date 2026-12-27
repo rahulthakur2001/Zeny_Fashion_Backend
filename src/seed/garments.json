@@ -1,0 +1,184 @@
+{
+  "tee-charcoal": {
+    "width": 1068,
+    "height": 1097,
+    "hookX": 50,
+    "hookY": 0.64,
+    "heightCm": 86.4
+  },
+  "tee-bone": {
+    "width": 1068,
+    "height": 1097,
+    "hookX": 50,
+    "hookY": 0.64,
+    "heightCm": 86.4
+  },
+  "tee-olive": {
+    "width": 1064,
+    "height": 1097,
+    "hookX": 50,
+    "hookY": 0.64,
+    "heightCm": 86.4
+  },
+  "tee-stripe": {
+    "width": 1006,
+    "height": 1097,
+    "hookX": 50,
+    "hookY": 0.64,
+    "heightCm": 83.2
+  },
+  "shirt-oxford-blue": {
+    "width": 1090,
+    "height": 1101,
+    "hookX": 50,
+    "hookY": 0.64,
+    "heightCm": 91.1
+  },
+  "shirt-cord-rust": {
+    "width": 1100,
+    "height": 1100,
+    "hookX": 50,
+    "hookY": 0.64,
+    "heightCm": 91.2
+  },
+  "shirt-linen-white": {
+    "width": 1090,
+    "height": 1101,
+    "hookX": 50,
+    "hookY": 0.64,
+    "heightCm": 91.1
+  },
+  "shirt-check-brown": {
+    "width": 1092,
+    "height": 1100,
+    "hookX": 50,
+    "hookY": 0.64,
+    "heightCm": 91.1
+  },
+  "polo-knit-espresso": {
+    "width": 1088,
+    "height": 1099,
+    "hookX": 50,
+    "hookY": 0.64,
+    "heightCm": 84
+  },
+  "polo-pique-green": {
+    "width": 1100,
+    "height": 1094,
+    "hookX": 50,
+    "hookY": 0.64,
+    "heightCm": 84
+  },
+  "hoodie-grey": {
+    "width": 948,
+    "height": 1100,
+    "hookX": 50,
+    "hookY": 0.64,
+    "heightCm": 84.8
+  },
+  "hoodie-ink": {
+    "width": 948,
+    "height": 1100,
+    "hookX": 50,
+    "hookY": 0.64,
+    "heightCm": 84.8
+  },
+  "sweatshirt-oat": {
+    "width": 936,
+    "height": 1102,
+    "hookX": 50,
+    "hookY": 0.73,
+    "heightCm": 81.9
+  },
+  "overshirt-olive": {
+    "width": 874,
+    "height": 1098,
+    "hookX": 50,
+    "hookY": 0.64,
+    "heightCm": 87.6
+  },
+  "jacket-denim": {
+    "width": 866,
+    "height": 1098,
+    "hookX": 50,
+    "hookY": 0.64,
+    "heightCm": 84.9
+  },
+  "gilet-moss": {
+    "width": 788,
+    "height": 1097,
+    "hookX": 50,
+    "hookY": 0.73,
+    "heightCm": 80.3
+  },
+  "bomber-espresso": {
+    "width": 836,
+    "height": 1098,
+    "hookX": 50,
+    "hookY": 0.64,
+    "heightCm": 85.4
+  },
+  "knit-crew-cream": {
+    "width": 966,
+    "height": 1101,
+    "hookX": 50,
+    "hookY": 0.73,
+    "heightCm": 81.7
+  },
+  "cardigan-oxblood": {
+    "width": 846,
+    "height": 1098,
+    "hookX": 50,
+    "hookY": 0.64,
+    "heightCm": 87.3
+  },
+  "trouser-olive": {
+    "width": 514,
+    "height": 1097,
+    "hookX": 50,
+    "hookY": 0.55,
+    "heightCm": 123.4
+  },
+  "trouser-camel": {
+    "width": 516,
+    "height": 1097,
+    "hookX": 50,
+    "hookY": 0.55,
+    "heightCm": 123.4
+  },
+  "cargo-stone": {
+    "width": 500,
+    "height": 1097,
+    "hookX": 50,
+    "hookY": 0.55,
+    "heightCm": 126.4
+  },
+  "jogger-grey": {
+    "width": 472,
+    "height": 1098,
+    "hookX": 50,
+    "hookY": 0.55,
+    "heightCm": 123.4
+  },
+  "jean-baggy-blue": {
+    "width": 490,
+    "height": 1097,
+    "hookX": 50,
+    "hookY": 0.55,
+    "heightCm": 122.7
+  },
+  "jean-baggy-black": {
+    "width": 494,
+    "height": 1097,
+    "hookX": 50,
+    "hookY": 0.55,
+    "heightCm": 122.7
+  },
+  "jean-straight-raw": {
+    "width": 456,
+    "height": 1097,
+    "hookX": 50,
+    "hookY": 0.55,
+    "heightCm": 123.3
+  }
+}

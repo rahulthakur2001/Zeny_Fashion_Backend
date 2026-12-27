@@ -1,0 +1,8 @@
+node_modules
+*.log
+.vercel
+
+# Passwords and keys. Only the example without values is shared.
+.env
+.env.*
+!.env.example
